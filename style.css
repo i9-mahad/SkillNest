@@ -1,0 +1,645 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+body{
+    font-family: poppins,sans-serif;
+}
+
+header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+    background-color: whitesmoke;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+}
+
+nav ul{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+}
+header h1 span{
+    color: #0f05d1;
+}
+
+
+.btn1{
+    width: 100px;
+    height: 30px;
+    border: 1px solid #4F46E5;
+    border-radius: 5px;
+    font-size: 18px;
+}
+
+.btn1:hover{
+    background-color: #0f05d1;
+    color: white;
+}
+.btn2{
+    width: 110px;
+    height: 30px;
+    border: none;
+    background-color: #4F46E5;
+    color: white;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.btn2:hover{
+    background-color: #0f05d1;
+    color: white;
+}
+
+/* section-2 */
+
+
+.hero-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    max-w: 1100px;
+    width: 100%;
+    gap: 60px;
+    padding: 20px;
+}
+
+@media (min-width: 768px) {
+    .hero-container {
+        flex-direction: row;
+    }
+    .hero-left, .hero-right {
+        width: 50%;
+    }
+}
+
+.hero-left {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-left: 80px;
+    margin-top: 100px;
+}
+
+.badge-top {
+    background-color: #eeebff;
+    color: #6366f1;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 6px 16px;
+    border-radius: 20px;
+    margin-bottom: 24px;
+}
+
+.hero-title {
+    font-size: 48px;
+    font-weight: 800;
+    color: #111827;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.highlight-text {
+    color: #4f46e5; 
+}
+
+.hero-description {
+    font-size: 16px;
+    color: #6b7280;
+    line-height: 1.6;
+    margin-bottom: 32px;
+    max-w: 450px;
+}
+
+.cta-buttons {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 40px;
+    width: 100%;
+}
+
+.btn-primary {
+    background-color: #4f46e5;
+    color: #ffffff;
+    padding: 14px 28px;
+    border-radius: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    box-shadow: 0 10px 15px -3px rgba(79, 70, 229, 0.3);
+    transition: background 0.2s;
+}
+
+.btn-primary:hover { background-color: #4338ca; }
+
+.btn-secondary {
+    border: 1px solid #c7d2fe;
+    color: #4f46e5;
+    padding: 14px 28px;
+    border-radius: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    background-color: transparent;
+    transition: background 0.2s;
+}
+
+.btn-secondary:hover { background-color: #f5f3ff; }
+
+.image2 img{
+    margin-right: 80px;
+    margin-top: 80px;
+    border-radius: 10px;
+}
+
+
+/* section-3 */
+
+.stats-section {
+  background-color: #f8f7ff;
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Container-ka dhexda ku haya kaadhadhka */
+.stats-container {
+  display: grid;
+  grid-template-cols: 1fr;
+  gap: 24px;
+  width: 100%;
+  max-width: 1100px;
+}
+
+/* Naqshadda Kaadhka */
+.stat-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 35px 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
+  transition: transform 0.3s ease;
+}
+
+/* Marka mouse-ka la dul dhigo (Hover effect) */
+.stat-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Goobada icon-ka ka dambaysa */
+.icon-wrapper {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+/* Midabada u gaarka ah icon kasta */
+.icon-blue {
+  background-color: #eeebff;
+  color: #4f46e5;
+}
+
+.icon-purple {
+  background-color: #f3e8ff;
+  color: #9333ea;
+}
+
+.icon-orange {
+  background-color: #fef3c7;
+  color: #b45309;
+}
+
+/* Qoraalka Lambarka (50K+, 200+, jst) */
+.stat-number {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1e1b4b;
+  margin-bottom: 6px;
+  letter-spacing: -0.5px;
+}
+
+/* Qoraalka hoose (Active Students, jst) */
+.stat-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #6b7280;
+}
+
+/* Responsive: Shaashadaha waaweyn sida Laptop/Desktop */
+@media (min-width: 768px) {
+  .stats-container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+
+/* section-4 */
+
+.features-section {
+  max-width: 1200px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+/* Qoraalka Sare */
+.section-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-header h2 {
+  font-size: 32px;
+  color: #111827;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.section-header p {
+  font-size: 16px;
+  color: #6b7280;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.5;
+}
+
+/* Bento Grid System */
+.features-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+/* Qaabka Guud ee Kaadhadhka */
+.feature-card {
+  border-radius: 24px;
+  padding: 40px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* 1. AI Mentorship Card */
+.card-ai {
+  background-color: #3b2fd9;
+  color: #ffffff;
+  min-height: 280px;
+}
+
+.card-ai h3 {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.card-ai p {
+  font-size: 15px;
+  color: #e0ddff;
+  max-width: 380px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.btn-ai {
+  background-color: #ffffff;
+  color: #3b2fd9;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  width: fit-content;
+  transition: background 0.2s;
+}
+
+.btn-ai:hover {
+  background-color: #f3f2ff;
+}
+
+/* Qurxinta Xiddigaha AI */
+.ai-stars {
+  position: absolute;
+  right: 10%;
+  top: 50%;
+  transform: translateY(-50%);
+  opacity: 0.15;
+  font-size: 80px;
+  pointer-events: none;
+}
+
+/* 2. Accredited Certificates Card */
+.card-cert {
+  background-color: #eae7f6;
+  color: #111827;
+}
+
+.cert-icon {
+  width: 45px;
+  height: 45px;
+  background-color: #111827;
+  color: #facc15;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.card-cert h3 {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.card-cert p {
+  font-size: 14px;
+  color: #4b5563;
+  line-height: 1.6;
+}
+
+/* 3. 24/7 Support Card */
+.card-support {
+  background-color: #9333ea;
+  color: #ffffff;
+  min-height: 250px;
+}
+
+.card-support h3 {
+  font-size: 24px;
+  margin-bottom: 12px;
+}
+
+.card-support p {
+  font-size: 14px;
+  color: #f3e8ff;
+  line-height: 1.6;
+}
+
+/* 4. Exclusive Network Card */
+.card-network {
+  background-color: #ffffff;
+  color: #111827;
+  border: 1px solid #f3f4f6;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.network-image {
+  width: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+  background-color: #0d1b2a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.network-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+.network-content h3 {
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.network-content p {
+  font-size: 14px;
+  color: #4b5563;
+  line-height: 1.6;
+}
+
+/* ==========================================
+   RESPONSIVE GRID (Laptop & Desktop)
+   ========================================== */
+@media (min-width: 900px) {
+  .features-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* Qaybta sare: Kaadhka AI wuxuu qaadanayaa 2 meelood, Cert wuxuu qaadanayaa 1 */
+  .card-ai {
+    grid-column: span 2;
+  }
+  
+  .card-cert {
+    grid-column: span 1;
+  }
+
+  /* Qaybta hoose: Support wuxuu qaadanayaa 1 meel, Network wuxuu qaadanayaa 2 */
+  .card-support {
+    grid-column: span 1;
+  }
+
+  .card-network {
+    grid-column: span 2;
+    flex-direction: row; /* Sawirka iyo Qoraalka isku garab dhig */
+    align-items: center;
+  }
+
+  .network-image {
+    width: 45%; /* Sawirku badh ha qaato */
+  }
+
+  .network-content {
+    width: 55%; /* Qoraalku badh ha qaato */
+  }
+}
+
+
+/* section -6 */
+
+.testimonials-section {
+  background-color: #fcfbfe; /* Midabka asalka jilicsan ee sawirka */
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 32px;
+  color: #111827;
+  font-weight: 700;
+  margin-bottom: 48px;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.testimonial-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 35px;
+  text-align: left;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.02);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Xiddigaha */
+.stars {
+  color: #b45309; /* Midabka guduudka/oranjiga mugdiga ah ee xiddigaha */
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.stars i {
+  margin-right: 4px;
+}
+
+/* Qoraalka markhaatiga */
+.testimonial-text {
+  font-size: 15px;
+  color: #374151;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  font-style: normal;
+}
+
+/* Qaybta macluumaadka qofka */
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.user-avatar {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.user-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 2px;
+}
+
+.user-role {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+
+/* section-7 */
+
+
+.footer-section {
+  background-color: #ffffff;
+  padding: 60px 20px 30px 20px;
+  border-top: 1px solid #f3f4f6;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.footer-logo {
+  font-size: 26px;
+  font-weight: 700;
+  color: #030712;
+  margin-bottom: 8px;
+}
+
+.footer-tagline {
+  font-size: 14px;
+  color: #4b5563;
+}
+
+/* Links-ka Footer-ka */
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  font-size: 14px;
+  color: #4b5563;
+  font-medium: 500;
+  transition: color 0.2s;
+}
+
+.footer-links a:hover {
+  color: #3b2fd9; /* Midabka bulshada marka la dul istaago */
+}
+
+/* Xuquuqda hoose */
+.footer-bottom {
+  max-width: 1200px;
+  margin: 40px auto 0 auto;
+  padding-top: 25px;
+  border-top: 1px solid #f3f4f6;
+  text-align: center;
+}
+
+.footer-bottom p {
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+/* ================= RESPONSIVE DESIGN ================= */
+@media (min-width: 768px) {
+  /* Kaadhadhku isku garab fariiso */
+  .testimonials-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  /* Footer-ku dhinac kasta mid ha aado */
+  .footer-container {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .footer-links {
+    gap: 35px;
+  }}
+
+
+
+
